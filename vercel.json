@@ -26,5 +26,12 @@
     "api/checkout.js": {
       "includeFiles": "{data/**,p/data/**}"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    }
+  ]
 }

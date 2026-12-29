@@ -53,7 +53,7 @@
     $("p-for").textContent = "Proposal for " + proposal.org;
     $("p-headline").textContent = proposal.headline;
     $("p-intro").textContent = proposal.intro;
-    $("p-meta").textContent = "Prepared by Foster Hayes on " + proposal.preparedOn + " · Valid until " + proposal.validUntil;
+    $("p-meta").textContent = "Prepared by Brackish on " + proposal.preparedOn + " · Valid until " + proposal.validUntil;
     $("a-org").textContent = proposal.org;
 
     proposal.working.forEach(function (w) { $("p-working").appendChild(el("li", {}, w)); });
@@ -287,7 +287,7 @@
         });
       return;
     }
-    btn.disabled = true; status.className = "form-status"; status.textContent = "Letting Foster know…";
+    btn.disabled = true; status.className = "form-status"; status.textContent = "Sending…";
     var data = new FormData();
     data.append("_subject", "Deposit sent (" + method + "): " + proposal.org);
     data.append("type", "deposit-sent");
