@@ -3,4 +3,4 @@ Allow: /
 Disallow: /p/
 Disallow: /signature
 
-Sitemap: https://hellobrackish.com/sitemap.xml
+Sitemap: https://www.hellobrackish.com/sitemap.xml
